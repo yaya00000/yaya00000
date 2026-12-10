@@ -1,9 +1,8 @@
 ## I'm a Leeds Beckett student aiming to learn more about python cuz it looks fun and thats about it tbh 
 #### "making failure my friend" - some random guy idk
-### @yag_will (insta)
+#### @yag_will (insta)
 
-<!--
-**yaya00000/yaya00000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+aya00000/yaya00000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -15,4 +14,5 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+--><!--
+**y
