@@ -2,5 +2,5 @@
 #### "making failure my friend" - some random guy idk
 #### @yag_will (insta)
 
-i want to get better at python. 
-i want to make friends in the field.
+##### i want to get better at python. 
+#### i want to make friends in the field.
